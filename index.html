@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Tablice – push, unshift, pop</title>
+</head>
+<body onload="dzialaj()">
+
+    <h2>Wynik operacji na tablicy:</h2>
+    <div id="wynik"></div>
+
+    <script>
+        function dzialaj() {
+            let tablica = ["mąka", "trawka", "kokos", "proszek"];
+            tablica.push("cukier");
+            tablica.unshift("woda");
+            tablica.pop();
+            let tekst = "";
+            for (let i = 0; i < tablica.length; i++) {
+                tekst += tablica[i] + "<br>";
+            }
+            document.getElementById("wynik").innerHTML = tekst;
+        }
+    </script>
+
+</body>
+</html>
